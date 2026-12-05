@@ -1,3 +1,5 @@
+> ⚠️ **MIRROR — NOT MY WORK.** This repository is a mirror of https://github.com/Yakumy/Station for reference only. I am not the author and do not maintain it.
+
 <div align="center">
   <img src="assets/station-main-logo.svg" alt="Station" width="112">
   <h1>All Displays, One flow.</h1>
